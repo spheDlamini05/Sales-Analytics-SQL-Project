@@ -161,3 +161,9 @@ order by 1
 alter table sales_analytics.customers_copy2
 drop row_num
 ;
+
+select *
+from sales_analytics.customers_copy2
+where country = 'Australia'
+;
+
